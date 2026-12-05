@@ -6,7 +6,7 @@
 - 🚀 Currently building **[Echkili](https://echkili.com)**: an anonymous AI listening companion that speaks Tunisian derja, with voice and a 3D avatar.
 - 🗣️ Training an open **Tunisian derja text-to-speech model** (fine-tuned from Habibi / F5-TTS), soon on [Hugging Face](https://huggingface.co/amir-choubani).
 - 🤖 Building AI agents and LLM apps with Spring AI, LangChain, LangGraph and the Vercel AI SDK.
-- 🌱 Learning: realtime voice AI and speech models.
+- 🌱 Learning: realtime voice AI and speech models, and following the [AI Engineer roadmap](https://roadmap.sh/ai-engineer).
 - 💬 Ask me about: Spring Boot, Kafka, Angular, Kubernetes, CI/CD, AI agents.
 
 ### 🧩 Projects
