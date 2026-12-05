@@ -41,8 +41,10 @@
 
 ### 📈 GitHub stats
 
-![Amir's GitHub stats](https://github-readme-stats.vercel.app/api?username=amirensit&show_icons=true&count_private=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirensit&layout=compact&hide_border=true)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amirensit&theme=default)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amirensit&theme=default)
+
+![GitHub streak](https://streak-stats.demolab.com?user=amirensit&hide_border=true)
 
 ---
 
