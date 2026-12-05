@@ -10,6 +10,14 @@
 - 👯 Open to collaborating on AI for North African dialects, web platforms and cloud-native tooling.
 - 💬 Ask me about: Spring Boot, Kafka, Angular, Next.js, Kubernetes, CI/CD, AI agents.
 
+### 🧩 Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[Echkili](https://echkili.com)** | Anonymous AI listening companion in Tunisian derja, with realtime voice and a 3D avatar | Next.js, TypeScript, OpenAI Realtime, PostgreSQL, Redis, Docker |
+| **[Aya Ekrili](https://aya-ekrili.tn)** | Peer-to-peer rental marketplace (cars, homes, equipment) in France and Tunisia | Spring Boot, Vue 3, PostgreSQL, Docker |
+| **Red Store** | Bilingual (French + Tunisian Arabic, RTL) e-commerce shop for a Tunisian fashion brand, cash on delivery and admin dashboard | Spring Boot 4, Java 21, Vue 3, Tailwind, PostgreSQL, Testcontainers |
+
 ### 🛠 Tech stack
 
 | Area | Tools |
