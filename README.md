@@ -7,7 +7,6 @@
 - 🗣️ Training an open **Tunisian derja text-to-speech model** (fine-tuned from Habibi / F5-TTS), soon on [Hugging Face](https://huggingface.co/amir-choubani).
 - 🤖 Building AI agents and LLM apps with Spring AI, LangChain and LangGraph.
 - 🌱 Learning: realtime voice AI and speech models.
-- 👯 Open to collaborating on AI for North African dialects, web platforms and cloud-native tooling.
 - 💬 Ask me about: Spring Boot, Kafka, Angular, Next.js, Kubernetes, CI/CD, AI agents.
 
 ### 🧩 Projects
