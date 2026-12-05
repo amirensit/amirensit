@@ -16,6 +16,7 @@
 | **[Echkili](https://echkili.com)** | Anonymous AI listening companion in Tunisian derja, with realtime voice and a 3D avatar | TypeScript, React, OpenAI Realtime, PostgreSQL, Redis, Docker |
 | **[Aya Ekrili](https://aya-ekrili.tn)** | Peer-to-peer rental marketplace (cars, homes, equipment) in France and Tunisia | Spring Boot, Vue 3, PostgreSQL, Docker |
 | **[Red Store](https://red-store.tn/)** | Bilingual (French + Tunisian Arabic, RTL) e-commerce shop for a Tunisian fashion brand, cash on delivery and admin dashboard | Spring Boot 4, Java 21, Vue 3, Tailwind, PostgreSQL, Testcontainers |
+| **[Veille Légale](https://veille-legal.tn/)** | Multi-tenant legal and regulatory compliance platform for Tunisian companies: compliance registers, action plans, real-time alerts and AI-assisted search of the Official Journal (JORT) | Spring Boot, Spring AI, Angular, Keycloak, PostgreSQL + pgvector, WebSocket |
 
 ### 🛠 Tech stack
 
